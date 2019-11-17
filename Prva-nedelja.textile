@@ -1,0 +1,3 @@
+Napravljeno je polje koje treba da predstavlja njivu.
+Plan za sledecu nedelju je da polje dobije trodimenzionalni oblik,da se doda krtica i da se omoguci upravljanje 
+njom.
